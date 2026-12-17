@@ -1,0 +1,78 @@
+[
+ {
+  "archivo": "H1_gancho_cena_del_24.png",
+  "sticker": null,
+  "zona_px": null
+ },
+ {
+  "archivo": "H2_encuesta_azul_o_vino.png",
+  "sticker": "ENCUESTA (Azul / Vino)",
+  "zona_px": [
+   190,
+   1250,
+   890,
+   1520
+  ],
+  "guia": "guias/H2_encuesta_azul_o_vino_GUIA.jpg"
+ },
+ {
+  "archivo": "H3_asi_se_ve_una_prenda_formato.png",
+  "sticker": null,
+  "zona_px": null
+ },
+ {
+  "archivo": "H4_slider_look_de_gala.png",
+  "sticker": "DESLIZADOR DE EMOJI 😍",
+  "zona_px": [
+   190,
+   1300,
+   890,
+   1500
+  ],
+  "guia": "guias/H4_slider_look_de_gala_GUIA.jpg"
+ },
+ {
+  "archivo": "H5_caja_preguntas_proximo_closet_sale.png",
+  "sticker": "CAJA DE PREGUNTAS",
+  "zona_px": [
+   190,
+   1180,
+   890,
+   1500
+  ],
+  "guia": "guias/H5_caja_preguntas_proximo_closet_sale_GUIA.jpg"
+ },
+ {
+  "archivo": "H6_quiz_look_reunion.png",
+  "sticker": "QUIZ (A / B / C · correcta: B)",
+  "zona_px": [
+   190,
+   1080,
+   890,
+   1520
+  ],
+  "guia": "guias/H6_quiz_look_reunion_GUIA.jpg"
+ },
+ {
+  "archivo": "H7_precios_closet_sale.png",
+  "sticker": "CUENTA REGRESIVA (solo con fecha confirmada)",
+  "zona_px": [
+   190,
+   1330,
+   890,
+   1560
+  ],
+  "guia": "guias/H7_precios_closet_sale_GUIA.jpg"
+ },
+ {
+  "archivo": "H8_cierre_dm_closet.png",
+  "sticker": "ENLACE (opcional) → ig.me/m/valengcloset",
+  "zona_px": [
+   190,
+   1330,
+   890,
+   1500
+  ],
+  "guia": "guias/H8_cierre_dm_closet_GUIA.jpg"
+ }
+]
