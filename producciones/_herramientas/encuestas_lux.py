@@ -55,7 +55,7 @@ def save(c, name, zones=()):
 T = P['tienda']
 # 1 · Gancho tipográfico
 c = base(NAVY); kicker(c, 'Closet Sale · Diciembre', 420, IVORY)
-headline(c, ['Lujo', 'silencioso.'], 600, 150, WHITE)
+headline(c, ['Tu estilo,', 'tu voto.'], 600, 140, WHITE)
 small(c, ['Esta semana, tú decides', 'qué estilo manda.'], 1000, 44, IVORY)
 small(c, ['Toca para votar  →'], 1450, 38, IVORY, J700)
 save(c, 'encuesta_01_gancho')

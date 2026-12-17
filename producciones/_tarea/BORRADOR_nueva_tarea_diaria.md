@@ -18,6 +18,7 @@ Actúa como director creativo de moda de lujo, productor audiovisual y estratega
 - Los reels se construyen con **video real en movimiento** (material de Valentina o clips de IA ya existentes en el repositorio): caminar de pasarela, giros, pelo y tela en movimiento, detalles de textura en macro y planos de seguimiento.
 - Modelos: **mujeres adultas ficticias nuevas**, latinas y diversas, con look de modelo editorial (no influencer). Antes de inventar una, mira si ya existe en `producciones/_modelos_ia/` y reutilízala para mantener su identidad. Si creas una nueva, guarda su descripción exacta ahí.
 - Escenarios: pasarela minimalista, estudio marfil y azul marino de la marca, calles elegantes de Bogotá o Medellín, hotel boutique y arquitectura en piedra. Siempre limpios, con aire y luz suave.
+- **Honestidad del copy:** Valeng Closet vende sobre todo ropa de SEGUNDA MANO. La estética es de pasarela, pero el texto NUNCA dice «lujo», «premium» ni «exclusivo», ni compara con esas marcas. Frase de marca: «Moda para tu estilo, a tu ritmo.»
 - Texto en pantalla mínimo y elegante: Playfair Display grande con mucho aire y Jost pequeño en mayúsculas espaciadas. Logo original al final, pequeño. Nunca texto encima de la prenda ni del rostro.
 - Música: solo con licencia comercial verificada o composición propia. Ritmo lento y elegante, tipo desfile.
 - Valentina y Coque solo aparecen si ya existe aprobación escrita en `FEEDBACK.md` para animarlos.

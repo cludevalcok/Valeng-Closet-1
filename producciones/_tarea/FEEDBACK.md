@@ -8,3 +8,4 @@
 - SÍ le gustó la prueba Kling (modelo caminando, estilo pasarela): "eso es lo que yo quiero".
 - NO hay más créditos de ElevenLabs: prohibido gastar créditos. Editar solo con material existente o videos reales que ella suba.
 - Pidió reel con la CEO en ese estilo: requiere créditos o video real grabado de Valentina.
+- NO usar "lujo silencioso" ni palabras de lujo en textos: es ropa de segunda mano. Sí mantener la estética de pasarela (le gustó mucho el reel_pasarela_diciembre).
