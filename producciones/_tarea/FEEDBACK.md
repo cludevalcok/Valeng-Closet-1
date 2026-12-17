@@ -5,3 +5,6 @@
 - SÍ quiere: estética de pasarela/campaña de lujo (referencias: Zara, Mango, Chanel, Prada, Hermès), modelos en movimiento real, hiperrealismo.
 - Prueba Kling (prueba_video_ia): pendiente su opinión.
 - Pidió encuestas para historias SIN modelos (entregadas en historias_encuestas_sin_modelos/).
+- SÍ le gustó la prueba Kling (modelo caminando, estilo pasarela): "eso es lo que yo quiero".
+- NO hay más créditos de ElevenLabs: prohibido gastar créditos. Editar solo con material existente o videos reales que ella suba.
+- Pidió reel con la CEO en ese estilo: requiere créditos o video real grabado de Valentina.
