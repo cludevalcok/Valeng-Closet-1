@@ -1,0 +1,32 @@
+{
+  "fecha": "2026-12-20",
+  "estado": "REVISION_PENDIENTE_APROBACION_HUMANA",
+  "creditos_usados": 0,
+  "material_movimiento": "producciones/2026-12-17/prueba_video_ia/prueba_kling_editorial_5s.mp4",
+  "archivos": [
+    "captions/captions_y_hashtags.md",
+    "estrategia/estrategia_del_dia.md",
+    "historias/H1_Gancho.jpg",
+    "historias/H2_Encuesta_vestido_o_dos_piezas.jpg",
+    "historias/H3_Presentacion_look_de_referencia.jpg",
+    "historias/H4_Deslizador_satin.jpg",
+    "historias/H5_Caja_preguntas.jpg",
+    "historias/H6_Juego_paleta_del_31.jpg",
+    "historias/H7_Oferta_Closet_Sale.jpg",
+    "historias/H8_Cierre_DM_REGALO.jpg",
+    "historias/guias_stickers/H2_Encuesta_vestido_o_dos_piezas_GUIA.jpg",
+    "historias/guias_stickers/H3_Presentacion_look_de_referencia_GUIA.jpg",
+    "historias/guias_stickers/H4_Deslizador_satin_GUIA.jpg",
+    "historias/guias_stickers/H5_Caja_preguntas_GUIA.jpg",
+    "historias/guias_stickers/H6_Juego_paleta_del_31_GUIA.jpg",
+    "historias/guias_stickers/H7_Oferta_Closet_Sale_GUIA.jpg",
+    "instrucciones/publicacion_stickers_y_cronograma.md",
+    "portadas/Portada_Reel1_Pasarela_de_domingo.jpg",
+    "portadas/Portada_Reel2_5_errores_para_el_24.jpg",
+    "portadas/Portada_Reel3_Regalos_Closet_Sale.jpg",
+    "reels/VC_20261220_Reel1_Deseo_Pasarela_de_domingo.mp4",
+    "reels/VC_20261220_Reel2_Engagement_5_errores_para_el_24.mp4",
+    "reels/VC_20261220_Reel3_Conversion_Regalos_Closet_Sale.mp4",
+    "reportes/reporte_QA_y_ejecucion.md"
+  ]
+}
